@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "databases": [
+    {
+      "id": "world",
+      "label": "World (from sqlzoo)",
+      "type": "sql_file",
+      "url": "databases/world.sql",
+      "cleanMySQLDump": false
+    },
+    {
+      "id": "world23",
+      "label": "World (with german data from 2023, One row per country)",
+      "type": "sql_file",
+      "url": "databases/world23.sql",
+      "cleanMySQLDump": false
+    },
+    {
+      "id": "world23v2",
+      "label": "World (with german data from 2023, wikidata; Multiple rows per country)",
+      "type": "sql_file",
+      "url": "databases/world23v2.sql",
+      "cleanMySQLDump": false
+    },
+    {
+      "id": "teachers",
+      "label": "Teachers Database (from sqlzoo)",
+      "type": "sql_file",
+      "url": "databases/teachers.sql",
+      "cleanMySQLDump": false
+    },
+    {
+      "id": "bus",
+      "label": "Bus Database (from sqlzoo)",
+      "type": "sql_file",
+      "url": "databases/bus.sql",
+      "cleanMySQLDump": false
+    },
+    {
+      "id": "movie",
+      "label": "Movie Database (from sqlzoo)",
+      "type": "sql_file",
+      "url": "databases/movie.sql",
+      "cleanMySQLDump": false
+    },
+    {
+      "id": "nobel",
+      "label": "Nobel Database (from sqlzoo)",
+      "type": "sql_file",
+      "url": "databases/nobel.sql",
+      "cleanMySQLDump": false
+    },
+    {
+      "id": "euro2012",
+      "label": "Euro 2012",
+      "type": "sql_file",
+      "url": "databases/euro2012.sql",
+      "cleanMySQLDump": false
+    }
+  ]
+}
